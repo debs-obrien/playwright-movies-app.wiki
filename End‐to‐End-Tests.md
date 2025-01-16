@@ -19,29 +19,14 @@ tests/
 ## Helpers
 The helpers folder contains utility functions that are used across multiple test files. These functions help with common tasks such as creating lists, adding movies, and navigating the app.
 
-* list-utilities.ts: Contains utility functions for managing movie lists.
-* list-test.ts: Contains helper functions for list-related tests.
-
 ## Logged-In Tests
-The logged-in folder contains tests that require the user to be logged in. These tests focus on managing movie lists and other authenticated actions.
-
-* manage-lists-before-each.spec.ts: Tests for creating and managing movie lists, with setup steps that run before each test.
-* manage-lists.spec.ts: Additional tests for managing movie lists.
+The logged-in folder contains tests that require the user to be logged in. These tests focus on managing movie lists and other authenticated actions. 
 
 ## Logged-Out Tests
 The logged-out folder contains tests that do not require the user to be logged in. These tests cover general app functionality such as browsing movies, sorting, and API interactions.
 
-* api.spec.ts: Tests for interacting with the TMDB API.
-* movie-aria-snapshots.spec.ts: Tests for verifying ARIA attributes and accessibility of movie details.
-* movie-list.spec.ts: Tests for browsing and interacting with movie lists.
-* sort-by.spec.ts: Tests for sorting movies by different criteria.
-
 ## Mocks
 The mocks folder contains JSON files used to mock API responses. These files are used in tests to simulate different scenarios and ensure consistent test results.
-
-* sort-by-original-title.json: Mock data for sorting movies by original title.
-* sort-by-release-date.json: Mock data for sorting movies by release date.
-* sort-by-vote-average.json: Mock data for sorting movies by vote average.
 
 ## What You Will Learn
 By exploring the tests in this folder, you will learn:
