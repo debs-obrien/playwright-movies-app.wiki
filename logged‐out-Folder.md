@@ -1,4 +1,4 @@
-Sure, here are the summaries with key takeaways for each test file:
+Summary of each file with key takeaways:
 
 ### api.spec.ts
 This file contains tests for the API endpoints of the Movies App. It verifies the responses for various API requests such as discovering movies by genre, searching for a movie, and fetching movie credits. The tests ensure that the API returns the expected data and status codes.
