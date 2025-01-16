@@ -1,4 +1,4 @@
-### Summary of Test Files in `logged-in` Folder
+Summary of Test Files in `logged-in` Folder
 
 #### `api.spec.ts`
 This file contains tests for API interactions related to movie lists. It uses Playwright's `request` and `context` objects to perform API requests and validate responses.
