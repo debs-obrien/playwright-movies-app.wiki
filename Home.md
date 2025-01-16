@@ -25,13 +25,6 @@ Here is an overview of the project's structure:
 2. **Run the Tests in VS Code:**
    - Use the [Playwright VS Code extension](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright).
 
-### Contributing
-Guidelines for contributing to this repository:
-1. Fork the repository.
-2. Create a new branch for your feature or bug fix.
-3. Commit your changes.
-4. Push to the branch.
-5. Create a pull request.
 
 ### FAQ
 1. **How do I run the app locally?**
