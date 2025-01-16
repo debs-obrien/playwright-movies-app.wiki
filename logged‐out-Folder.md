@@ -9,14 +9,14 @@ This file contains tests for API interactions related to movie categories and so
 - **Movie Sorted by Popularity**: Fetches movies sorted by popularity and verifies the order.
 - **Movie Sorted by Vote Average**: Fetches movies sorted by vote average and verifies the order.
 
-## `auth.spec.ts`
+## auth.spec.ts
 This file contains tests for authentication-related features. It ensures that the login and logout functionalities work as expected.
 
 **Key Tests:**
 - **Login**: Tests the login process with valid credentials.
 - **Logout**: Tests the logout process and verifies that the user is logged out.
 
-## `dark-mode.spec.ts`
+## dark-mode.spec.ts
 This file contains tests for the dark mode feature. It verifies that the dark mode can be toggled and that the UI updates accordingly.
 
 **Key Tests:**
@@ -37,28 +37,28 @@ This file contains tests for the movie list feature. It verifies that movies are
 - **Verify Movie List**: Checks that the movie list contains the expected movies.
 - **Verify Movie Details Page**: Clicks on a movie and verifies the details page.
 
-## `movie.spec.ts`
+## movie.spec.ts
 This file contains tests for individual movie pages. It verifies that the movie details are correctly displayed.
 
 **Key Tests:**
 - **Verify Movie Details**: Checks that the movie details page displays the correct information.
 - **Verify Movie Cast**: Checks that the movie cast is correctly listed.
 
-## `navigation.spec.ts`
+## navigation.spec.ts
 This file contains tests for navigation-related features. It verifies that the navigation links work as expected.
 
 **Key Tests:**
 - **Navigate to Home**: Clicks on the home link and verifies the navigation.
 - **Navigate to Movies**: Clicks on the movies link and verifies the navigation.
 
-## `pagination.spec.ts`
+## pagination.spec.ts
 This file contains tests for pagination-related features. It verifies that the pagination controls work as expected.
 
 **Key Tests:**
 - **Next Page**: Clicks on the next page button and verifies the navigation.
 - **Previous Page**: Clicks on the previous page button and verifies the navigation.
 
-## `search.spec.ts`
+## search.spec.ts
 This file contains tests for the search functionality. It verifies that the search results are correctly displayed.
 
 **Key Tests:**
