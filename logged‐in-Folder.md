@@ -8,7 +8,7 @@ This file contains tests for the API endpoints related to managing lists in the 
 - Ensures correct creation, updating, and deletion of lists.
 
 ## login.setup.ts
-This file sets up the login process for the Movies App. It includes a test for logging in a user and verifying access to the user profile. The test navigates to the login page, fills in the username and password, submits the form, and verifies that the user is logged in by checking the visibility of the 'Create New List' link. The storage state is saved to persist the login session.
+This file sets up the login process for the Movies App. It includes a test for logging in a user and verifying access to the user profile. The test navigates to the login page, fills in the username and password, submits the form, and verifies that the user is logged in. The storage state is saved to persist the login session.
 
 **Key Takeaways:**
 - Sets up and verifies user login.
