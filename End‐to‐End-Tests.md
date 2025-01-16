@@ -22,13 +22,13 @@ The helpers folder contains utility functions that are used across multiple test
 * list-utilities.ts: Contains utility functions for managing movie lists.
 * list-test.ts: Contains helper functions for list-related tests.
 
-##Logged-In Tests
+## Logged-In Tests
 The logged-in folder contains tests that require the user to be logged in. These tests focus on managing movie lists and other authenticated actions.
 
 * manage-lists-before-each.spec.ts: Tests for creating and managing movie lists, with setup steps that run before each test.
 * manage-lists.spec.ts: Additional tests for managing movie lists.
 
-##Logged-Out Tests
+## Logged-Out Tests
 The logged-out folder contains tests that do not require the user to be logged in. These tests cover general app functionality such as browsing movies, sorting, and API interactions.
 
 * api.spec.ts: Tests for interacting with the TMDB API.
