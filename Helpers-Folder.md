@@ -14,7 +14,7 @@ This file contains utility functions to assist with testing list-related feature
 #### `list-test.ts`
 This file extends the base Playwright test with a custom fixture listPage that provides a Page instance prepopulated with a list of movies. The fixture performs several setup steps, including creating a page, creating lists, adding movies to the lists, and adding images to the first movie in each list. The fixture also opens the lists page and provides the Page fixture for use in tests.
 
-*Key Features:*
+**Key Features:**
 
 * Extends the base Playwright test with a custom fixture listPage.
 * Creates a page and navigates it.
