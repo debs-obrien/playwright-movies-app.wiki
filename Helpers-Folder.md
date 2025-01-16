@@ -3,7 +3,7 @@ Summary of Testing Files
 #### `list-utilities.ts`
 This file contains utility functions to assist with testing list-related features in the application. The functions are designed to interact with the UI elements and perform actions such as creating lists, adding movies to lists, and adding images to lists. Each function uses Playwright's Page fixture to interact with the browser page and includes detailed steps to perform the required actions.
 
-*Key Functions:*
+**Key Functions:**
 
 * createList(page: Page, listName: string, listDescription: string): Creates a new list with the specified name and description.
 * openLists(page: Page, name: string = 'My Lists')]: Navigates to the "My Lists" section of the user profile.
