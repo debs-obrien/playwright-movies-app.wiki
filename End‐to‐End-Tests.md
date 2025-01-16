@@ -2,7 +2,7 @@
 This project includes a comprehensive suite of end-to-end tests designed to ensure the robustness and reliability of the Movies App. The tests are written using Playwright and cover a wide range of scenarios, including authentication, search, sorting, API interactions, and more. This wiki will help you understand the structure of the tests folder, the types of tests it contains, and what you can learn from it.
 
 ## Folder Structure
-The [tests](vscode-file://vscode-app/Applications/Visual%20Studio%20Code%20-%20Insiders%202.app/Contents/Resources/app/out/vs/code/electron-sandbox/workbench/workbench.html) folder is organized as follows:
+The tests folder is organized as follows:
 
 ```md
 tests/
