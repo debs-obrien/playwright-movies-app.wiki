@@ -1,5 +1,5 @@
 ### Introduction
-This repository provides a comprehensive guide to writing Playwright tests, covering a wide range of scenarios to ensure your application is robust and reliable. The source code is a demo Movies App built with Next.js and React, utilizing the [The Movie Database (TMDB)](https://www.themoviedb.org/) API for testing purposes. This project is a fork of [next-movies](https://github.com/debs-obrien/next-movies).
+This repository provides a comprehensive guide to writing Playwright tests, covering a wide range of scenarios to ensure your application is robust and reliable. The source code is a demo Movies App built with Next.js and React, utilizing the [The Movie Database (TMDB)](https://www.themoviedb.org/) API for testing purposes. This project is a fork of [next-movies](https://github.com/tastejs/next-movies).
 
 ### Getting Started
 1. **Clone the Repository:**
