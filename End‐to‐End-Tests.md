@@ -6,7 +6,7 @@ The tests folder is organized as follows:
 
 ```md
 tests/
-├── [helpers]/
+├── helpers/
 │   ├── helper files used across tests
 ├── logged-in/
 │   ├── all tests that require user to be logged in including the setup test
