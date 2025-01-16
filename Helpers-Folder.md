@@ -1,23 +1,17 @@
-Summary of Testing Files
+Summary of each file in the `helpers` folder with key takeaways:
 
-## list-utilities.ts
-This file contains utility functions to assist with testing list-related features in the application. The functions are designed to interact with the UI elements and perform actions such as creating lists, adding movies to lists, and adding images to lists. Each function uses Playwright's Page fixture to interact with the browser page and includes detailed steps to perform the required actions.
+### list-test.ts
+This file contains helper functions and setup for managing movie lists in the Movies App. It includes functions for adding movies to a list, selecting images for a list, and viewing the list. The file uses Playwright's `test` and `page` objects to interact with the browser and perform actions on the movie lists.
 
-**Key Functions:**
+**Key Takeaways:**
+- Provides helper functions for managing movie lists.
+- Includes setup and teardown for list-related tests.
+- Uses Playwright's `test` and `page` objects for browser interactions.
 
-* createList(page: Page, listName: string, listDescription: string): Creates a new list with the specified name and description.
-* openLists(page: Page, name: string = 'My Lists')]: Navigates to the "My Lists" section of the user profile.
-* addMovie(page: Page, movieName: string): Adds a movie to the list on the given page.
-* addImageToList(page: Page, movieName: string): Adds an image to the list for the specified movie.
-* navigateToMovieList(page: Page, name: string): Navigates to the movie list page by clicking on a link with the specified name.
+### list-utilities.ts
+This file contains utility functions for navigating and interacting with the "My Lists" section of the user profile in the Movies App. It includes a function to open the "My Lists" section from the user profile menu and verifies the URL to ensure correct navigation.
 
-## list-test.ts
-This file extends the base Playwright test with a custom fixture listPage that provides a Page instance prepopulated with a list of movies. The fixture performs several setup steps, including creating a page, creating lists, adding movies to the lists, and adding images to the first movie in each list. The fixture also opens the lists page and provides the Page fixture for use in tests.
-
-**Key Features:**
-
-* Extends the base Playwright test with a custom fixture listPage.
-* Creates a page and navigates it.
-* Creates lists and adds movies to them.
-* Adds an image to the first movie in each list.
-* Opens the lists page.
+**Key Takeaways:**
+- Provides utility functions for navigating to "My Lists" section.
+- Ensures correct navigation and URL verification.
+- Uses Playwright's `page` object for browser interactions.
