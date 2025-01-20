@@ -1,3 +1,5 @@
+This file was generated using copilot chat with the prompt "Can you create a summary for all the test files in the logged-out folder in markdown format with key takeaways?".
+
 Summary of each file with key takeaways:
 
 ## api.spec.ts
